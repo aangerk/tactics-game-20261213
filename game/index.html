@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — five heroes, five fields of ash</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #120b07;
+    display: grid; place-items: center; }
+  #game { display: block; touch-action: none; cursor: pointer;
+    box-shadow: 0 0 60px rgba(224,101,58,0.25); }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberfall Tactics: a turn-based tactics game. Command five heroes — knight, archer, pyromancer, cleric and rogue — across five grid battlefields of forest, high crags, glasswater and banner forts. Move on blue tiles, strike red-ringed foes with a shown hit, damage and crit forecast, spend cooldown abilities, and rout the enemy force each mission."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
